@@ -556,7 +556,7 @@ h1, h2, h3 {
 .lifeline-btn {
   background: rgba(255, 255, 255, 0.85);
   border: 1px solid var(--surface-border);
-  color: var(--text-primary);
+  color: #8b1e2d;
   padding: 0.4rem 0.85rem;
   border-radius: 99px;
   cursor: pointer;
