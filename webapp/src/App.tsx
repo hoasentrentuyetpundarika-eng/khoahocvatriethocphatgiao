@@ -369,7 +369,7 @@ const QuizEngine: React.FC<{ quizId: string; onBack: () => void }> = ({ quizId, 
         <div style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', flexWrap: 'wrap', gap: '0.65rem', marginBottom: '1rem', color: 'var(--text-secondary)' }}>
           <span>Câu {currentIdx + 1} / {questions.length}</span>
           {question.difficulty && (
-            <span style={{ padding: '0.25rem 0.65rem', borderRadius: '999px', color: 'var(--primary)', background: 'var(--primary-soft)', border: '1px solid var(--primary)', fontSize: '0.82rem', fontWeight: 700 }}>
+            <span style={{ padding: '0.25rem 0.65rem', borderRadius: '999px', color: 'var(--primary)', background: 'var(--primary-soft)', border: '1px solid var(--primary)', fontSize: '0.82rem', fontWeight: 400 }}>
               Mức độ: {question.difficulty}
             </span>
           )}
