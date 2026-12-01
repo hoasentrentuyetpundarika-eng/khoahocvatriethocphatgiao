@@ -7182,7 +7182,7 @@ export const quizzes: Record<string, QuizQuestion[]> = {
     },
     {
       "id": "w16_27",
-      "text": "Một học viên nói: “Hữu tình, con người, Sư Cô và Tenzin Yangchen cùng chỉ một người, nên tất cả nhất định là Một.” Sai lầm chính là gì?",
+      "text": "Một học viên nói: “Hữu tình, con người, Sư Cô và Tenzin Yangchen cùng chỉ một người, nên tất cả nhất định là Một.” Trong cách hiểu này, học viên đã nhầm lẫn điều gì?",
       "options": [
         "Cho rằng một người có thể được nhận diện ở nhiều khoảng cách khác nhau.",
         "Đồng nhất cùng một chất thể với Một, bỏ qua các nội dung hiển hiện riêng trong tư duy.",
