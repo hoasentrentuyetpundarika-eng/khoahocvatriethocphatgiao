@@ -2,9 +2,9 @@
 
 :root {
   --primary: #b45309; /* Hổ phách trầm ấm / amber-700 */
-  --primary-hover: #92400e; /* Hổ phách nâu đất / amber-800 */
-  --secondary: #78350f; /* Nâu hoàng gia / amber-900 */
-  --primary-deep: #5a2a0c;
+  --primary-hover: #b45309; /* Đồng nhất với màu nâu vàng ấm chủ đạo */
+  --secondary: #b45309; /* Đồng nhất với màu nâu vàng ấm chủ đạo */
+  --primary-deep: #b45309;
   --primary-soft: #fbf7ee;
   --primary-border: #ead1b4;
   --accent-gold: #d39b3b;
@@ -100,7 +100,7 @@ h1, h2, h3 {
   line-height: 1.35;
   padding: 0.12em 0;
   color: var(--primary-hover);
-  background: linear-gradient(135deg, var(--primary-hover), var(--primary));
+  background: var(--primary);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   margin-bottom: 0.15rem;
@@ -242,7 +242,7 @@ h1, h2, h3 {
 }
 
 .tab-btn.active {
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: var(--primary);
   color: #ffffff;
   border-color: transparent;
   box-shadow: 0 4px 14px rgba(180, 83, 9, 0.22);
@@ -390,7 +390,7 @@ h1, h2, h3 {
 
 .md-viewer p {
   margin-bottom: 1.1rem;
-}/* Màu phân cấp cho phần mở đầu của mỗi bài ghi chép */.md-viewer > p:nth-child(1) > strong,.md-viewer > p:nth-child(2) > strong {  color: var(--primary-hover); background: linear-gradient(135deg, var(--primary-hover), var(--primary)); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;}.md-viewer > p:nth-child(3) > em,.md-viewer > p:nth-child(4) > em {  color: #8b1e2d;}
+}/* Màu phân cấp cho phần mở đầu của mỗi bài ghi chép */.md-viewer > p:nth-child(1) > strong,.md-viewer > p:nth-child(2) > strong {  color: var(--primary-hover); background: var(--primary); -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;}.md-viewer > p:nth-child(3) > em,.md-viewer > p:nth-child(4) > em {  color: #8b1e2d;}
 
 .md-viewer ul, .md-viewer ol {
   margin-left: 1.25rem;
@@ -802,7 +802,7 @@ h1, h2, h3 {
 
 .result-back-btn {
   color: #ffffff;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: var(--primary);
   border: none;
   box-shadow: 0 4px 12px rgba(180, 83, 9, 0.2);
 }
@@ -862,7 +862,7 @@ h1, h2, h3 {
 
 .btn-primary {
   width: 100%;
-  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  background: var(--primary);
   color: white;
   border: none;
   padding: 0.75rem 2rem;
@@ -895,7 +895,7 @@ h1, h2, h3 {
 
 .quiz-list-title {
   color: var(--primary-hover);
-  background: linear-gradient(135deg, var(--primary-hover), var(--primary));
+  background: var(--primary);
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
